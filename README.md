@@ -6,11 +6,18 @@
 
 A program that writes one short DIY recipe recreating the Baccarat Rouge 540 scent at home (at most 1000 characters) to /output/entry.txt.
 
+The recipe gives exact drop counts for the saffron and jasmine opening,
+the amberwood heart, and the woody base, then covers dilution strength,
+four weeks of maceration, how it wears, and basic skin-safety cautions.
+
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+That creates /output if needed, checks the recipe against the gate, and
+writes it with no trailing newline.
 
 ---
 
